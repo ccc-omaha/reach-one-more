@@ -132,6 +132,14 @@ content:
         label: Caption under the church icons
         description: The small line under the 27 church icons on the Everywhere card.
         type: string
+      - name: churchesLinkText
+        label: Button text under the church icons
+        description: The yellow outlined button under that caption on the Everywhere card.
+        type: string
+      - name: churchesLink
+        label: Button link under the church icons
+        description: Where that button goes (the 27 Churches site). Opens in a new tab. Leave blank to hide the button.
+        type: string
 
   # ---------------------------------------------------------------
   - name: stories

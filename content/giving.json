@@ -25,5 +25,7 @@
       "Resource the planting of 27 churches among least-reached peoples"
     ]
   },
-  "churchesCaption": "27 churches by 2027"
+  "churchesCaption": "27 churches by 2027",
+  "churchesLinkText": "Track the progress",
+  "churchesLink": "https://27.cccomaha.org"
 }

@@ -11,7 +11,7 @@ const tie = s => s.replace(/ (\S{1,14})$/, '&nbsp;$1');
 const fmt = s => tie(esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/\*(.+?)\*/g, '<em>$1</em>')
-  .replace(/\[(.+?)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g, '<a href="$2">$1</a>'));
+  .replace(/\[(.+?)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g, (m, t, u) => /^https?:/.test(u) ? `<a href="${u}" target="_blank" rel="noopener">${t}</a>` : `<a href="${u}">${t}</a>`));
 const txt = s => tie(esc(s));
 const img = p => esc(String(p || '').replace(/^\//, ''));
 const vimeo = link => (String(link || '').match(/(\d{6,})/) || [])[1] || '';
@@ -126,7 +126,8 @@ ${(g.cards || []).map((c, i) => `        <div class="card reveal">
       </div>
       <div class="where">${where('here', 'Here')}${where('there', 'There')}${where('everywhere', 'Everywhere', `
           <div class="churches" id="churches" aria-hidden="true"></div>
-          <p class="churches-cap">${txt(gv.churchesCaption)}</p>`)}
+          <p class="churches-cap">${txt(gv.churchesCaption)}</p>${gv.churchesLink ? `
+          <a class="churches-link" href="${esc(gv.churchesLink)}" target="_blank" rel="noopener">${txt(gv.churchesLinkText || 'Track the progress')}<span aria-hidden="true"> &rarr;</span><span class="sr-only"> (opens in a new tab)</span></a>` : ''}`)}
       </div>
     </div>
   </section>
@@ -188,13 +189,13 @@ ${(faq || []).map(f => `        <details>
     <ul>
       <li><a href="tel:${esc(String(ft.phone).replace(/\D/g, ''))}">${esc(ft.phone)}</a></li>
       <li><a href="mailto:${esc(ft.email)}">${esc(ft.email)}</a></li>
-      <li><a href="https://cccomaha.org">cccomaha.org</a></li>
+      <li><a href="https://cccomaha.org" target="_blank" rel="noopener">cccomaha.org</a></li>
     </ul>
     <ul>
-      <li><a href="https://youtube.com/@cccomaha">YouTube</a></li>
-      <li><a href="https://instagram.com/cccomaha">Instagram</a></li>
-      <li><a href="https://facebook.com/cccomaha">Facebook</a></li>
-      <li><a href="https://tiktok.com/@cccomaha">TikTok</a></li>
+      <li><a href="https://youtube.com/@cccomaha" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://instagram.com/cccomaha" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://facebook.com/cccomaha" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://tiktok.com/@cccomaha" target="_blank" rel="noopener">TikTok</a></li>
     </ul>
     <p class="copy">&copy; <span id="yr">2026</span> Christ Community Church</p>
   </div>

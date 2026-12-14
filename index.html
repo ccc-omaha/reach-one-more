@@ -276,6 +276,10 @@
   .churches svg{width:100%;aspect-ratio:1;fill:none;stroke:var(--rom-yellow);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:0;transform:scale(.4);transition:opacity .4s,transform .4s}
   .churches.in svg{opacity:1;transform:none}
   .churches-cap{font-size:.85rem;margin-top:10px;opacity:.8}
+  .churches-link{display:inline-block;margin-top:16px;padding:10px 18px;border:1px solid var(--rom-yellow);border-radius:4px;color:var(--rom-yellow);font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+  .churches-link:hover{background:var(--rom-yellow);color:var(--navy)}
+  .churches-link:focus-visible{outline:2px solid var(--white);outline-offset:3px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
   /* Video popup */
   .vmodal{margin:auto;border:0;padding:0;background:transparent;width:min(1200px,94vw);max-width:none;max-height:none;overflow:visible}
@@ -343,7 +347,7 @@
     <div class="wrap">
       <div class="intro-copy reveal">
         <p class="eyebrow" style="color:var(--rom-yellow)">Christ Community&nbsp;Church</p>
-        <p class="lede">For over 100 years, CCC has been called to make disciples, reach the lost in Omaha, and send the gospel around the world. Reach One More gave that calling fresh expression for a new&nbsp;generation.</p>
+        <p class="lede">For over 100 years, CCC has been called to make disciples, reach the lost in Omaha, and send the gospel around the world. <em>Reach One More</em> gave that calling fresh expression for a new&nbsp;generation.</p>
         <p class="archive-note"><strong>Reach One More launched in fall 2023</strong> and ran through December 2024. This page explains what it was and why it still shapes who we&nbsp;are.</p>
       </div>
 
@@ -351,7 +355,7 @@
         <div class="vision-copy">
           <p class="eyebrow" style="color:var(--rom-yellow)">Our Vision</p>
           <h2>There is always one&nbsp;more.</h2>
-          <p>Reach One More is an evangelistic initiative built on a value CCC has held for a century. A friend. A neighbor. Someone in a hard-to-reach place who has never heard the name of&nbsp;Jesus.</p>
+          <p><em>Reach One More</em> is an evangelistic initiative built on a value CCC has held for a century: Reaching a friend. A neighbor. Someone in a hard-to-reach place who has never heard the name of&nbsp;Jesus.</p>
         </div>
         <div class="verse">
           <blockquote>And the Lord added to their number daily those who were being&nbsp;saved.</blockquote>
@@ -380,7 +384,7 @@
         <p>Every person at CCC was invited to take a real step in three&nbsp;areas.</p>
       </div>
       <div class="people parallax" data-speed="0.03" id="people" aria-hidden="true"></div>
-      <p class="people-cap">Everyone engaged. Everyone reaching <span>one&nbsp;more</span>.</p>
+      <p class="people-cap">Everyone engaged. Everyone reaching <span>one&nbsp;more.</span></p>
       <div class="cards">
         <div class="card reveal">
           <svg class="ico"><use href="#i-witness"/></svg>
@@ -401,14 +405,14 @@
     </div>
   </section>
 
-  <div class="band" role="img" aria-label="Indonesia"><img data-speed="0.1" data-fill style="--focus:center 80%" src="images/Indonesia---by-Tyler-Morgan---Unsplash---Expanded.webp" alt=""></div>
+  <div class="band" role="img" aria-label="Green City"><img data-speed="0.1" data-fill style="--focus:center 80%" src="images/Indonesia---by-Tyler-Morgan---Unsplash---Expanded.webp" alt=""></div>
 
   <section class="funding">
     <div class="wrap">
       <div class="goal-head reveal">
         <p class="eyebrow">Secondary Goal</p>
         <p class="big">$<span data-count="12.2" data-dec="1">12.2</span> Million</p>
-        <p>Given over thirteen months to fund local and global missions, improve CCC's spaces for discipleship, and equip the next&nbsp;generation.</p>
+        <p>Given over thirteen months to fund local and global missions, improve CCC’s spaces for discipleship, and equip the next&nbsp;generation.</p>
       </div>
       <div class="bars" id="bars">
         <div class="bar-label"><span>Total goal</span><span>$12.2M</span></div>
@@ -449,12 +453,13 @@
           <h3>Everywhere</h3>
           <p class="amt">$1,590,000</p>
           <ul>
-            <li>Join the Green City&nbsp;Initiative</li>
+            <li>Join the Green City&nbsp;initiative</li>
             <li>Serve least-reached nations through the Great Commission&nbsp;Fund</li>
             <li>Resource the planting of 27 churches among least-reached&nbsp;peoples</li>
           </ul>
           <div class="churches" id="churches" aria-hidden="true"></div>
           <p class="churches-cap">27 churches by&nbsp;2027</p>
+          <a class="churches-link" href="https://27.cccomaha.org" target="_blank" rel="noopener">Track the&nbsp;progress<span aria-hidden="true"> &rarr;</span><span class="sr-only"> (opens in a new tab)</span></a>
         </article>
       </div>
     </div>
@@ -487,8 +492,8 @@
         <p class="eyebrow">A Letter from Minister Mark&nbsp;Ashton</p>
         <h2>Why Reach One&nbsp;More?</h2>
         <p>Coming out of COVID-19, our elders spent a season in prayer asking God what was next for Christ Community Church. We held more than thirty focus groups and two leadership retreats to listen&nbsp;well.</p>
-        <p>What emerged was a clear picture of CCC's fingerprint: a central place in the Omaha Metro, a deep care for people who have never heard of Jesus, a culture of generosity, a willingness to take faith-filled risks, a holy dissatisfaction with the status quo, strong care and counseling ministries, and a passion to reach one&nbsp;more.</p>
-        <p>With 102 years of ministry behind us, a strong campus, and no debt, the easy choice would have been to coast. Our elders chose to press forward. Reach One More is not a property campaign. It is an evangelistic initiative to reach one more person here, there, and&nbsp;everywhere.</p>
+        <p>What emerged was a clear picture of CCC’s fingerprint: a central place in the Omaha Metro, a deep care for people who have never heard of Jesus, a culture of generosity, a willingness to take faith-filled risks, a holy dissatisfaction with the status quo, strong care and counseling ministries, and a passion to reach one&nbsp;more.</p>
+        <p>With 102 years of ministry behind us, a strong campus, and no debt, the easy choice would have been to coast. Our elders chose to press forward. <em>Reach One More</em> is not a property campaign. It is an evangelistic initiative to reach one more person here, there, and&nbsp;everywhere.</p>
         <p>I am grateful for everyone who joined us in this&nbsp;work.</p>
         <img class="sig" src="images/mark-sig.webp" alt="Mark Ashton signature">
         <p class="signoff">Minister Mark&nbsp;Ashton</p>
@@ -507,28 +512,28 @@
       </div>
       <div class="faq-list">
         <details>
-          <summary>What was Reach One&nbsp;More?</summary>
+          <summary>What was *Reach One&nbsp;More*?</summary>
           <p>A church-wide initiative launched in October 2023 that called every person at CCC to pray for, love, and share Jesus with one person in their life, and to give generously toward reaching people here in Omaha, there in hard places, and everywhere among the least-reached&nbsp;nations.</p>
         </details>
         <details>
           <summary>How long did the financial commitment&nbsp;run?</summary>
-          <p>Thirteen months, from the First Big Give on December 3, 2023 through December 2024. Gifts were given above regular giving into one fund supporting core ministry, local biblical justice, global missions, and campus&nbsp;upgrades.</p>
+          <p>Thirteen months, from the “First Big Give” on December 3, 2023, through December 2024. Gifts were given above regular giving into one fund supporting core ministry, local biblical justice, global missions, and campus&nbsp;upgrades.</p>
         </details>
         <details>
           <summary>Is reaching one more still something we&nbsp;do?</summary>
-          <p>Yes. The giving campaign had an end date. Reaching one more does not. It is a lifelong commitment for every follower of Jesus, and it remains part of CCC's&nbsp;DNA.</p>
+          <p>Yes. The giving campaign had an end date. Reaching one more does not. It is a lifelong commitment for every follower of Jesus, and it remains part of CCC’s&nbsp;DNA.</p>
         </details>
         <details>
-          <summary>What if I don't know any non-Christians?</summary>
+          <summary>What if I don’t know any non-Christians?</summary>
           <p>Start by praying that God would bring someone into your life who is open to friendship, and that he would make you a fisher of&nbsp;people.</p>
         </details>
         <details>
-          <summary>What if I don't know how to share my&nbsp;faith?</summary>
-          <p>CCC offers evangelism and Seeker Small Group training. Find current options at <a href="https://cccomaha.info">cccomaha.info</a> under Classes &amp;&nbsp;Events.</p>
+          <summary>What if I don’t know how to share my&nbsp;faith?</summary>
+          <p>CCC offers evangelism and Seeker Small Group training. Find current options at <a href="https://cccomaha.info" target="_blank" rel="noopener">cccomaha.info</a> under Classes &amp;&nbsp;Events.</p>
         </details>
         <details>
-          <summary>I'm new to CCC. Where do I&nbsp;start?</summary>
-          <p>We would love for you to make CCC your church home. Take CCC 101 at <a href="https://cccomaha.info">cccomaha.info</a>, or reach out to our team at <a href="https://cccomaha.org/staff">cccomaha.org/staff</a>.</p>
+          <summary>I’m new to CCC. Where do I&nbsp;start?</summary>
+          <p>We would love for you to make CCC your church home. Take CCC 101 at <a href="https://cccomaha.info" target="_blank" rel="noopener">cccomaha.info</a>, or reach out to our team at <a href="https://cccomaha.org/staff" target="_blank" rel="noopener">cccomaha.org/staff</a>.</p>
         </details>
       </div>
     </div>
@@ -544,13 +549,13 @@
     <ul>
       <li><a href="tel:4023303360">402.330.3360</a></li>
       <li><a href="mailto:info@cccomaha.org">info@cccomaha.org</a></li>
-      <li><a href="https://cccomaha.org">cccomaha.org</a></li>
+      <li><a href="https://cccomaha.org" target="_blank" rel="noopener">cccomaha.org</a></li>
     </ul>
     <ul>
-      <li><a href="https://youtube.com/@cccomaha">YouTube</a></li>
-      <li><a href="https://instagram.com/cccomaha">Instagram</a></li>
-      <li><a href="https://facebook.com/cccomaha">Facebook</a></li>
-      <li><a href="https://tiktok.com/@cccomaha">TikTok</a></li>
+      <li><a href="https://youtube.com/@cccomaha" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://instagram.com/cccomaha" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://facebook.com/cccomaha" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://tiktok.com/@cccomaha" target="_blank" rel="noopener">TikTok</a></li>
     </ul>
     <p class="copy">&copy; <span id="yr">2026</span> Christ Community Church</p>
   </div>
